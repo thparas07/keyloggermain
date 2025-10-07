@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">keylogger</string>
+    <string name="logo">KeyCap</string>
+    <string name="start">Start</string>
+    <string name="SAVE">Save</string>
+    <string name="Stop">Stop</string>
+    <string name="textBox">Text</string>
+    <string name="Input">Enter Number of Keys:</string>
+    <string name="save">Save:</string>
+    <string name="decs">TODO:</string>
+    <string name="enter_a_number">Enter a number</string>
+    <string name="check_db_connection">Check DB </string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="welcome">"Welcome !"</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="login_failed">"Login failed"</string>
+    <string name="scan_results_will_appear_here">scan_results_will_appear_here</string>
+    <string name="enter_url_to_scan">enter_url_to_scan</string>
+    <string name="scan_url">scan_url</string>
+    <string name="keycap">KeyCap</string>
+    <string name="check_db">CHECK DB</string>
+    <string name="enter_number_of_keys">Enter Number of Keys</string>
+    <string name="text">Text</string>
+
+</resources>
